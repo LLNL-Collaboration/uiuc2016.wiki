@@ -26,7 +26,7 @@ The list below outlines the agenda for the project.  Generally speaking, this li
 
 - Mesh Viewer
     - Environment Setup
-        - Obtain Mesh Viewer prototype js code (from Jiang, Ming)
+        - Obtain Mesh Viewer prototype js code (from Ming)
         - Install node.js
         - Setup a setup a repo with a package.json, webpack setup – etc that includes includes build and unit test targets
         - Setup an initial "smoke" unit test for the Mesh Viewer
@@ -58,14 +58,14 @@ The list below outlines the agenda for the project.  Generally speaking, this li
         - Extend the server so that it supports REST calls for sending both json and base64 encoded arrays for mesh bp tress
 - Data
     - Obtain example mesh data from Conduit (tests/blueprint/t_blueprint_mesh_examples creates data in hdf5 format)
-    - Obtain sim mesh data (from @minglars and @)
+    - Obtain sim mesh data (from Ming and Kenny)
         - Write code to convert a simple 2d unstructured quad mesh from Ming or Kenny's data to conform to the mesh blueprint
 - Extended UI
     - Obtain PhosphorJS (http://phosphorjs.github.io/) and explore its examples
         - https://github.com/phosphorjs/phosphor-splitpanel
         - http://phosphorjs.github.io/examples/dockpanel/
     - Package the Mesh Viewer to be used as a PhosphorJS Widget
-    - Obtain Parallel Coordinates Plot js code (from Jiang, Ming)
+    - Obtain Parallel Coordinates Plot js code (from Ming)
     - Package the  Parallel Coordinates Plot to be used as a PhosphorJS Widget
     - Explore how PhosphorJS messaging can be used to communicate selections from one widget to another
     - Demonstrate linking and brushing between the Mesh Viewer Widget and to the Parallel Coordiantes Plot Widget
