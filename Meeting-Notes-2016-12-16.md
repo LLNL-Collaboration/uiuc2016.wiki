@@ -1,15 +1,15 @@
 Attendees:
 Cyrus, Kenny, Huck, Tong Li, Xingrui
 
-- two weeks ago, added support for blueprint format for mesh viewer
-- did so by converted blueprint format to ming's format, for this week the goals where:
+Refresher: Two weeks ago, added support for blueprint format for mesh viewer. This was done by converting blueprint format to ming's format, this week the goals where:
 
-* look at supporting blueprint directly (without transform to ming's format)
+* look at supporting blueprint directly (without transformING to ming's format)
 * figure out how to use conduit server 
 
 Huck: looked at mesh viewer, needs to convert blueprint to an assoc array or map to emit to d3 for rendering. 
 
 Cyrus: In the future we need to look at the best way to emit this data. 
+Kenny: There should be a path for d3 to digest the arrays
 
 Xingrui: looked into the conduit server, wanted to know if we are doing rest or websocket. 
 
