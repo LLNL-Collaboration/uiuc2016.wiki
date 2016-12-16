@@ -15,7 +15,7 @@ Xingrui: looked into the conduit server, wanted to know if we are doing rest or 
 
 Cyrus: the rest case should suffice. 
 
-For an idea of the usage model of the conduit server -- see the example under "Conduit Mesh Blueprint REST Server"
+For an idea of the usage model of the conduit server -- see the info on launching the conduit node relay viewer under "Conduit Mesh Blueprint REST Server"
 https://github.com/LLNL-Collaboration/uiuc2016/wiki
 
 
