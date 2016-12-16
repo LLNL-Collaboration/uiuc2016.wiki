@@ -48,6 +48,7 @@ The list below outlines the agenda for the project.  Generally speaking, this li
         - Run the client node viewer example server and connect to it from another machine
             - Start the container: `docker run -p 9000:9000 -t -i conduit-ubuntu:master`
         - In the container run: `/conduit/install-debug/bin/conduit_relay_node_viewer --address 0.0.0.0 /conduit/build-debug/tests/blueprint/braid_2d_examples.hdf5`
+        - Open your web browser to localhost:9000
         - Demo deploying the docker container on AWS
     - Blueprint Server Development
         - Setup a repo and basic cmake project for the server code
