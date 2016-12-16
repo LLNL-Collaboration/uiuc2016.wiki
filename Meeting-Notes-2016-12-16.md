@@ -8,14 +8,19 @@ Cyrus, Kenny, Huck, Tong Li, Xingrui
 * figure out how to use conduit server 
 
 Huck: looked at mesh viewer, needs to convert blueprint to an assoc array or map to emit to d3 for rendering. 
+
 Cyrus: In the future we need to look at the best way to emit this data. 
 
 Xingrui: looked into the conduit server, wanted to know if we are doing rest or websocket. 
+
 Cyrus: the rest case should suffice. 
-For the usage model, see the example under "Conduit Mesh Blueprint REST Server"
+
+For an idea of the usage model of the conduit server -- see the example under "Conduit Mesh Blueprint REST Server"
 https://github.com/LLNL-Collaboration/uiuc2016/wiki
 
 
+Todo Items:
+Finish Doodle Poll on meeting time for next semester by the end of the first week of school (1/20/17)
 
 
 
