@@ -1,7 +1,14 @@
-Attendees:
-Cyrus, Kenny, Huck, Tong Li, Xingrui
+## Attendees ##
 
-Refresher: Two weeks ago, added support for blueprint format for mesh viewer. This was done by converting blueprint format to ming's format, this week the goals where:
+- Cyrus
+- Kenny
+- Huck
+- Tong
+- Xingrui
+
+## Progress Review ##
+
+Two weeks ago, added support for blueprint format for mesh viewer. This was done by converting blueprint format to ming's format, this week the goals where:
 
 * look at supporting blueprint directly (without transformING to ming's format)
 * figure out how to use conduit server 
@@ -18,11 +25,6 @@ Cyrus: the rest case should suffice.
 For an idea of the usage model of the conduit server -- see the info on launching the conduit node relay viewer under "Conduit Mesh Blueprint REST Server"
 https://github.com/LLNL-Collaboration/uiuc2016/wiki
 
+## Upcoming Tasks ##
 
-Todo Items:
-Finish Doodle Poll on meeting time for next semester by the end of the first week of school (1/20/17)
-
-
-
-
-
+- Finish Doodle Poll on meeting time for next semester by the end of the first week of school (1/20/17)
