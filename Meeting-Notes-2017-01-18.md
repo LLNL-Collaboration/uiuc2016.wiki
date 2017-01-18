@@ -1,7 +1,6 @@
 ## Attendees ##
 
 - Joe
-- 
 
 ## Progress Review ##
 
