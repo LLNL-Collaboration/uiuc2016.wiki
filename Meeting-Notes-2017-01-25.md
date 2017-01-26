@@ -20,5 +20,5 @@
 ## Upcoming Tasks ##
 
 - Huck: Use the [Conduit websocket example](https://github.com/LLNL/conduit/tree/master/src/libs/relay/web_clients/wsock_test) to implement a websocket in the mesh viewer that receives Blueprint mesh data.
-- Xingrui/Tong: Create a server that uses Conduit (Relay) like the [Conduit websocket example](https://github.com/LLNL/conduit/blob/master/src/tests/relay/t_relay_websocket.cpp) that loads a Blueprint mesh and sends it repeatedly to the mesh viewer over a websocket.
+- Xingrui/Tong: Create a server that uses Conduit (Relay) like the [Conduit websocket example](https://github.com/LLNL/conduit/blob/master/src/tests/relay/t_relay_websocket.cpp) to load a Blueprint mesh and send it repeatedly to the mesh viewer over a websocket.
 - All: Plot out an agenda for the project over the course of the next few weeks using the GitHub issue tracker.
