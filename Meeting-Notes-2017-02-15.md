@@ -20,6 +20,6 @@
 
 - Huck: Continue implementing a websocket in the mesh viewer that receives Blueprint mesh data, working through issues with backend communication ([issue #11](https://github.com/LLNL-Collaboration/uiuc2016/issues/11)).
   - Verify the correctness of the front-end websocket code.
-- Xingrui/Tong: Xingrui/Tong: Continue implementing a websocket server that sends Blueprint mesh data repeatedly, using the [LLNL instructions](https://github.com/LLNL-Collaboration/uiuc2016/issues/12) as a guide ([issue #12](https://github.com/LLNL-Collaboration/uiuc2016/issues/12)).
+- Xingrui/Tong: Continue implementing a websocket server that sends Blueprint mesh data repeatedly, using the [LLNL instructions](https://github.com/LLNL-Collaboration/uiuc2016/issues/12) as a guide ([issue #12](https://github.com/LLNL-Collaboration/uiuc2016/issues/12)).
   - Implement a new web server class that reads in a Blueprint JSON file, pushes this string to a Conduit Node, and then serves that node's contents during fetches.
 - All: Integrate the websocket server with the mesh viewer and display a mesh sent from the server to the mesh viewer in real time.
