@@ -1,7 +1,10 @@
 ## Attendees ##
 
 - Joe
-- TODO
+- Ming
+- Huck
+- Xingrui
+- Tong
 
 ## Progress Review ##
 
