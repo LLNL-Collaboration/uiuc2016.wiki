@@ -23,4 +23,4 @@
   - Mock up a detailed view of the components/data flow for the mesh viewer websocket test using Powerpoint or a similar application (something similar to the diagram in [issue 4](https://github.com/LLNL-Collaboration/uiuc2016/issues/4)).
   - Finalize the implementation of the C++ websocket server that sends Blueprint mesh data continuously over a websocket ([issue #12](https://github.com/LLNL-Collaboration/uiuc2016/issues/12)).
   - Add an option to the C++ websocket server executable that allows the path to the Blueprint JSON file to be specified.
-  - Verify that the entire workflow properly functions by hooking up the mesh viewer to receive mesh data from the C++ websocket server..
+  - Verify that the entire workflow properly functions by hooking up the mesh viewer to receive mesh data from the C++ websocket server.
