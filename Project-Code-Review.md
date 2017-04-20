@@ -15,6 +15,7 @@
   - The `simulate` function can be changed to perturb one arbitrary field.
   - The `verify` function should be altered so that it doesn't require the
     existence of these fields.
+- Replace magic numbers with constant variables or passed in values.
 
 ### Simulate Function ###
 
